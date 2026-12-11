@@ -9,7 +9,7 @@
     <version>0.2.7</version>
     <packaging>jar</packaging>
 
-    <name>SkyblockRemake</name>
+    <name>HypickelSkyCube</name>
 
     <properties>
         <java.version>1.17.1</java.version>
@@ -46,18 +46,6 @@
                                     <Sealed>true</Sealed>
                                 </manifestEntries>
                             </manifestSection>
-                            <manifestSection>
-                                <name>me/CarsCupcake/</name>
-                                <manifestEntries>
-                                    <Sealed>true</Sealed>
-                                </manifestEntries>
-                            </manifestSection>
-                            <manifestSection>
-                                <name>me/CarsCupcake/</name>
-                                <manifestEntries>
-                                    <Sealed>true</Sealed>
-                                </manifestEntries>
-                            </manifestSection>
                         </manifestSections>
                     </archive>
                 </configuration>
@@ -74,11 +62,10 @@
                         </goals>
                         <configuration>
                             <createDependencyReducedPom>false</createDependencyReducedPom>
-                            <outputFile>C:\Users\09car\Desktop\Plugin\Skyblock 1.17.1 Network\Dungeon\plugins\SkyblockRemake.jar</outputFile>
+                            <outputFile>${project.build.directory}/HypickelSkyCube.jar</outputFile>
                             <shadedArtifactAttached>true</shadedArtifactAttached>
                             <transformers>
-                                <transformer implementation=
-                                                     "org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
                                     <mainClass>me.CarsCupcake.SkyblockRemake.setup.Main</mainClass>
                                 </transformer>
                             </transformers>
@@ -177,12 +164,10 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.5.1</version>
                 <executions>
-                    <!-- Replacing default-compile as it is treated specially by maven -->
                     <execution>
                         <id>default-compile</id>
                         <phase>none</phase>
                     </execution>
-                    <!-- Replacing default-testCompile as it is treated specially by maven -->
                     <execution>
                         <id>default-testCompile</id>
                         <phase>none</phase>
