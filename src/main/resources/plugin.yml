@@ -1,0 +1,90 @@
+main: me.CarsCupcake.SkyblockRemake.Main
+name: SkyblockRemake
+version: "0.2.7"
+author: CarsCupcake
+api-version: 1.17
+depend:  [FastAsyncWorldEdit]
+
+commands:
+  gm:
+    description: "Quick Gamemode Toggle"
+  item:
+    description: "Get Custom items"
+  npc:
+  terminal:
+  lavabounce:
+  statsystem:
+  healthitems:
+  stats:
+    usage: /stats <stat> <amount>
+  e:
+  testobject:
+  spawns:
+  part:
+  slayer:
+  beacon:
+  laser:
+  ench:
+    description: Custom enchants
+  av:
+    description: Opens an anvil
+  reforge:
+  coins:
+  canon:
+  kuudra:
+  generate:
+  accessoryslots:
+  unlockpowers:
+  event:
+  addpetxp:
+  addskillxp:
+  dungeon:
+  giveeditionitem:
+  startboss:
+  craft:
+  selectmob:
+  entitynpc:
+  deliver:
+  mob:
+  setting:
+  dummy:
+  star:
+  potion:
+  ah:
+  bz:
+  fixenchants:
+  undozap:
+  setcounter:
+  max:
+  loadschematic:
+  room:
+  quest:
+  rifttime:
+  wd:
+    aliases:
+      - wardrobe
+  wardrobe:
+    aliases:
+      - wd
+  drhelp:
+    description: command for staff members
+  compile:
+    description: command for staff members
+  gemstonegrinder:
+    description: opens the Gemstone Grinder
+    aliases: gsg
+  gsg:
+    description: opens the Gemstone Grinder
+    aliases: gemstonegrinder
+  customitem:
+    description: Makes an custom item
+  hex:
+    description: Opens the hex
+  tentakleattack:
+    description: Debug Command
+  regenboss:
+  accessory:
+  accessories:
+  accessorybag:
+  setatp:
+  setattributes:
